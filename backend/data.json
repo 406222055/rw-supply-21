@@ -1,0 +1,127 @@
+{
+  "suppliers": [
+    {
+      "id": 1,
+      "name": "青禾生鲜供应社",
+      "contactName": "李晓梅",
+      "phone": "13800010001",
+      "category": "蔬果",
+      "settlementCycle": "周结",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "城南冷链仓",
+      "contactName": "周健",
+      "phone": "13800010002",
+      "category": "肉禽蛋奶",
+      "settlementCycle": "半月结",
+      "status": "active"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "supplierId": 1,
+      "name": "高山番茄",
+      "category": "蔬菜",
+      "unit": "斤",
+      "purchasePrice": 3.2,
+      "salePrice": 4.9,
+      "stock": 180,
+      "minStock": 40,
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "supplierId": 1,
+      "name": "脆甜苹果",
+      "category": "水果",
+      "unit": "斤",
+      "purchasePrice": 5.4,
+      "salePrice": 7.5,
+      "stock": 120,
+      "minStock": 30,
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "supplierId": 2,
+      "name": "鲜鸡蛋",
+      "category": "蛋品",
+      "unit": "板",
+      "purchasePrice": 16,
+      "salePrice": 22,
+      "stock": 36,
+      "minStock": 20,
+      "status": "active"
+    }
+  ],
+  "leaders": [
+    {
+      "id": 1,
+      "name": "王芳",
+      "community": "锦华苑",
+      "phone": "13900020001",
+      "address": "锦华苑 3 号门团点",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "name": "陈强",
+      "community": "河畔家园",
+      "phone": "13900020002",
+      "address": "河畔家园南门物业旁",
+      "status": "active"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "orderNo": "GB202606160001",
+      "leaderId": 1,
+      "customerName": "刘女士",
+      "customerPhone": "13700030001",
+      "pickupTime": "2026-06-16 18:00",
+      "status": "待供应确认",
+      "totalAmount": 39.3,
+      "createdAt": "2026-06-16 09:20:00",
+      "items": [
+        {
+          "productId": 1,
+          "productName": "高山番茄",
+          "supplierId": 1,
+          "quantity": 2,
+          "unit": "斤",
+          "unitPrice": 4.9,
+          "subtotal": 9.8
+        },
+        {
+          "productId": 3,
+          "productName": "鲜鸡蛋",
+          "supplierId": 2,
+          "quantity": 1,
+          "unit": "板",
+          "unitPrice": 22,
+          "subtotal": 22
+        },
+        {
+          "productId": 2,
+          "productName": "脆甜苹果",
+          "supplierId": 1,
+          "quantity": 1,
+          "unit": "斤",
+          "unitPrice": 7.5,
+          "subtotal": 7.5
+        }
+      ],
+      "events": [
+        {
+          "at": "2026-06-16 09:20:00",
+          "role": "用户",
+          "action": "提交订单"
+        }
+      ]
+    }
+  ]
+}
